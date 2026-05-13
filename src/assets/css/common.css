@@ -1,0 +1,53 @@
+#app {
+	font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #414141;
+	padding-bottom: 60px;
+}
+body {
+	margin: 0;
+	background-color: rgb(9, 101, 9);
+}
+ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+li {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+p {
+	margin: 0;
+}
+input::-webkit-input-placeholder {
+	color: #ccc;
+}
+.hide {
+	display: none;
+}
+.hidden {
+	visibility: hidden;
+}
+.van-dialog {
+	border-radius: 4px !important;
+}
+.van-dialog__confirm, .van-dialog__confirm:active {
+	color: #FE4603 !important;
+}
+.van-button {
+	font-size: 16px !important;
+	border-radius: 4px !important;
+}
+.van-list__loading {
+	width: 100%;
+}
+.van-list__finished-text {
+	width: 100%;
+}
+.van-dialog__message {
+  /* text-align: left !important; */
+	line-height: 160% !important;
+}
